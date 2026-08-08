@@ -24,3 +24,16 @@ flowchart TD
     B --> C[PostgreSQL]
     B --> D[Redis]
     B --> E[HSM]
+````
+
+## Ecosystem
+
+```mermaid
+flowchart LR
+    A[BluAuth] --> B[BluKeys]
+    B --> C[Cryptographic Keys]
+    B --> D[Future HSM]
+```
+
+> 🚧 BluKeys is currently under development.
+
